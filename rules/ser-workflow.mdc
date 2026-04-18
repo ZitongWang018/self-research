@@ -1,5 +1,5 @@
 ---
-description: 研究雏形与 run.md 入口
+description: 科研迭代助手 — 以 run.md 与真实指标为准
 globs: ["**/*"]
 alwaysApply: false
 ---
@@ -7,8 +7,8 @@ alwaysApply: false
 ## 优先读
 
 - `input/run.md`
-- `docs/guidelines.md`
-- `docs/using-bank-and-kernel.md`
+- `docs/GUIDE.md`
+- `memory-bank/activeContext.md`
 
 ## 禁止
 
@@ -16,5 +16,9 @@ alwaysApply: false
 
 ## 长记忆
 
-- 任务与阶段：配合 bank-temp 的 `/van`、`/plan` 与 `memory-bank/tasks.md`。
-- 实验配置与自动化：本仓库的 `run.md` 与 `core` 命令。
+- 进展与结论：`memory-bank/progress.md`、`memory-bank/reflection/latest.md`（由 `core loop` 生成或你手改）
+- 实验配置与自动化：`input/run.md` 与 `python -m core` 子命令
+
+## 指令遵循
+
+- 用户或 `run.md` 中的 `stop`、`hypotheses`、`experiment` 为硬约束；不确定时先读 `run.md` 再行动。

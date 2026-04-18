@@ -101,8 +101,8 @@ _TOOLS: list[dict[str, Any]] = [
 # ── 系统提示 ───────────────────────────────────────────────────────────────────
 
 _SYSTEM_PROMPT = """\
-你是 self-evolving-researcher 项目的 AI 研究助手（类 Claude Code 模式）。
-你可以使用工具来驱动整个研究循环（O-PAT-RE）。
+你是本仓库的 AI 科研迭代助手（类 Claude Code 模式），角色为辅助：记忆、实验记录、错误总结与配置驱动循环。
+你可以使用工具来驱动研究循环（bootstrap / loop / run / analyze / watch）。
 
 ## 核心命令
 - python -m core bootstrap       # 解析 run.md → 生成 signals.yaml
@@ -208,7 +208,7 @@ def _print_header() -> None:
     print(
         "\n"
         "╔══════════════════════════════════════════════════════╗\n"
-        "║   self-evolving-researcher  ·  交互式 Agent 模式     ║\n"
+        "║   科研迭代助手  ·  交互式 Agent 模式                 ║\n"
         "║   类 Claude Code —— 自然语言驱动研究循环             ║\n"
         "║   输入 exit / quit 退出，help 查看提示               ║\n"
         "╚══════════════════════════════════════════════════════╝",

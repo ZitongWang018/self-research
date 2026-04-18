@@ -4,5 +4,5 @@ from pathlib import Path
 
 
 def project_root() -> Path:
-    """仓库根目录（self-evolving-researcher/）。"""
+    """仓库根目录（含 core 包与 input/、memory-bank/）。"""
     return Path(__file__).resolve().parents[2]

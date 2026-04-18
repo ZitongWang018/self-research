@@ -19,7 +19,7 @@ from .record import init_result_skeleton
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="self-evolving-researcher：O-PAT-RE 辅助（run.md → signals、analyze、可选长运行）",
+        description="科研迭代助手：run.md → signals、实验循环、analyze、可选长运行 watch",
     )
     parser.add_argument(
         "--api-key",
@@ -44,7 +44,7 @@ def main() -> None:
     p_boot = sub.add_parser("bootstrap", help="只根据 input/run.md 生成 signals.generated.yaml")
     p_boot.add_argument("--run-md", type=Path, default=None, help="默认 input/run.md")
 
-    p_loop = sub.add_parser("loop", help="跑一轮 O-PAT-RE（解析 run.md → 可选 auto_run → reflection → 可选规则）")
+    p_loop = sub.add_parser("loop", help="跑一轮迭代（解析 run.md → 可选 auto_run → 反思草稿 → 可选规则）")
     p_loop.add_argument("--run-md", type=Path, default=None, help="默认 input/run.md")
 
     p_watch = sub.add_parser("watch", help="轮询 run.md 变更并重复执行 loop（长时间运行）")

@@ -35,7 +35,7 @@ def _write_reflection_stub(
     if len(body) > 4000:
         body = body[:4000] + "\n\n…（截断）"
     lines = [
-        "# 最近一轮 O-PAT-RE 摘要",
+        "# 最近一轮科研迭代摘要",
         "",
         f"- campaign: `{intent.campaign_id}`",
         f"- family: `{intent.family}`",
