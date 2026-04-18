@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+.env
+.env.local
+
+# Model weights & large caches — never commit
+*.safetensors
+*.gguf
+**/pytorch_model.bin
+checkpoints/
+models/
+huggingface/
+.cache/
+# 由 `python -m core bootstrap` 生成，可按需纳入版本控制
+input/signals.generated.yaml
+*.pyc
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# 本地实验输出（按需取消注释）
+# experiments/
+# memory-bank/*.jsonl

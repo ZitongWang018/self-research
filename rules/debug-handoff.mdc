@@ -1,0 +1,7 @@
+---
+description: 若存在 debug 交接文件，优先处理再改业务逻辑
+globs: ["_meta/debug/**", "**/*.py"]
+alwaysApply: false
+---
+
+当 `_meta/debug/HANDOFF.md` 存在时，说明上一轮命令失败并已记录 Traceback。请先读该文件，用你自己的推理决定是安装依赖、改导入还是改代码；处理完后可运行 `python -m core debug clear`。不要假设 Python 已替你执行过 pip。

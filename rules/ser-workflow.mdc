@@ -1,0 +1,20 @@
+---
+description: 研究雏形与 run.md 入口
+globs: ["**/*"]
+alwaysApply: false
+---
+
+## 优先读
+
+- `input/run.md`
+- `docs/guidelines.md`
+- `docs/using-bank-and-kernel.md`
+
+## 禁止
+
+- 编造未出现在 `metrics.json` / `result.json` 中的数值。
+
+## 长记忆
+
+- 任务与阶段：配合 bank-temp 的 `/van`、`/plan` 与 `memory-bank/tasks.md`。
+- 实验配置与自动化：本仓库的 `run.md` 与 `core` 命令。

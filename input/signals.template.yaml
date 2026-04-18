@@ -1,0 +1,19 @@
+# 复制为 signals.generated.yaml（或由 `python -m core bootstrap` 从 run.md 生成）。
+# 使用 `python -m core run --signals <文件>` 时须配置 experiment.command，且命令在实验目录写出 metrics.json。
+
+campaign_id: ""
+family: ""
+notes: ""
+hypotheses: []
+param_space:
+  mode: random
+  bounds: {}
+stop:
+  max_rounds: 0
+  max_seconds: 0
+  allow_infinite: false
+  require_all_goals: true
+  goals: []
+experiment:
+  command: []
+  env: {}

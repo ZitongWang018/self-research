@@ -1,0 +1,8 @@
+# 核心：YAML 配置与 CLI
+PyYAML>=6.0
+
+# LLM 客户端（自修复 + 反思生成 + 智能参数建议）
+openai>=1.0.0
+
+# 可选：批量分析与作图（pip install -r requirements-optional.txt）
+# numpy matplotlib pandas
